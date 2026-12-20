@@ -44,9 +44,10 @@ describe("AI Atlas data integrity", () => {
 describe("AI Atlas UI interactions", () => {
   it("opens Module 0 showing real app showcase and Module 1 showing AGENTS.md & Skill", () => {
     render(<App />);
+    expect(screen.getAllByText("AGENTS.md").length).toBeGreaterThanOrEqual(2);
     fireEvent.click(screen.getByRole("button", { name: /打开模块 00：如果我第一天使用 AI 我会/ }));
-    expect(screen.getByText("Ghostty")).toBeInTheDocument();
-    expect(screen.getByText("Raycast")).toBeInTheDocument();
+    expect(screen.getAllByText("Ghostty").length).toBeGreaterThanOrEqual(2);
+    expect(screen.getAllByText("Raycast").length).toBeGreaterThanOrEqual(2);
 
     fireEvent.click(screen.getByRole("button", { name: "下一个模块" }));
     expect(screen.getByText("最容易听懵的核心概念（配真实文件示例）")).toBeInTheDocument();

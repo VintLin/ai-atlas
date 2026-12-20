@@ -14,6 +14,15 @@ interface FilterBarProps {
   completedCount: number;
 }
 
+const QUICK_JUMPS = [
+  { label: "AGENTS.md", query: "AGENTS.md" },
+  { label: "Agent Skill", query: "Agent Skill" },
+  { label: "Ghostty / Mac 必装", query: "Ghostty" },
+  { label: "localhost 端口", query: "localhost" },
+  { label: "Git Commit 回档", query: "Commit" },
+  { label: "Subagent 审核", query: "Subagent" }
+];
+
 export function FilterBar({
   query,
   onQueryChange,
@@ -122,6 +131,20 @@ export function FilterBar({
         <span className="ds-section-label">
           显示 {visibleCount} / {totalCount}
         </span>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-1.5 border-t border-[var(--line)] pt-2.5">
+        <span className="ds-section-label mr-1">高频直达：</span>
+        {QUICK_JUMPS.map((jump) => (
+          <button
+            key={jump.label}
+            type="button"
+            onClick={() => onQueryChange(query === jump.query ? "" : jump.query)}
+            className="rounded border border-[var(--line)] bg-[var(--surface-subtle)] px-2 py-0.5 font-mono text-[11px] text-[var(--body)] transition-colors hover:border-[var(--line-strong)] hover:text-[var(--ink)] cursor-pointer"
+          >
+            {jump.label}
+          </button>
+        ))}
       </div>
     </section>
   );

@@ -71,6 +71,16 @@ export function ModuleCard({ item, completed, onSelect }: ModuleCardProps) {
           <p className="m-0 text-[13px] leading-[1.6] text-[var(--body)]">
             {item.tagline}
           </p>
+          <div className="flex flex-wrap gap-1 pt-1">
+            {item.keywords.slice(0, 3).map((kw) => (
+              <span
+                key={kw}
+                className="rounded border border-[var(--line)] bg-[var(--surface-subtle)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--muted)]"
+              >
+                {kw}
+              </span>
+            ))}
+          </div>
         </div>
 
         <div className="flex items-center justify-between gap-2 border-t border-[var(--line)] pt-2.5 text-[11.5px] text-[var(--muted)]">
