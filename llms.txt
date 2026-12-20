@@ -5,18 +5,18 @@
 > 定位: Vibe Coding 时代的交互式 AI 素养通识地图（8 大模块 · 8 个纯前端 SVG 微交互实验）
 
 ## Phase 1: Day 1 上手与心智
-- [00 如果我第一天使用 AI 我会](https://vintlin.com/ai-atlas/#day-1-with-ai): 必装软件、必装 Skill、电脑基础配置、实用 AI 技巧与新手避坑清单；内嵌「Day 1 起步配置清单生成器」。
-- [01 AI 名词概念](https://vintlin.com/ai-atlas/#ai-concepts): 从 LLM、Token、Context Window、RAG、微调、Function Calling、MCP，到 CLI、Agent Skill、AGENTS.md、SubAgent、Harness Engineering 与 Eval；内嵌「Token/上下文窗口模拟器」与「三层同心圆图谱」，联动 Vint 博客两篇原文深读。
+- [00 如果我第一天使用 AI 我会](https://vintlin.com/ai-atlas/#day-1-with-ai): 真实在用的 Mac 常用软件清单（ChatGPT、Claude Code / Codex、Antigravity、Ghostty、Raycast、Xnip、Obsidian、Typora、Skill Flow、UGit）+ 真实图标与安装命令 + 电脑必做 4 项配置；内嵌「Day 1 起步配置清单生成器」。
+- [01 AI 名词概念](https://vintlin.com/ai-atlas/#ai-concepts): 重点拆解 AGENTS.md、Agent Skill（含真实文件结构示例）、Context Window、MCP vs CLI、SubAgent & Eval、Harness Engineering，并附「Prompt / AGENTS.md / Agent Skill / MCP & CLI / SubAgent」五词对照表与博客两篇原文深读。
 
 ## Phase 2: Vibe Coding 必备工程常识
-- [02 前后端组成](https://vintlin.com/ai-atlas/#frontend-backend): HTML（骨架）/ CSS（皮肤）/ JS（肌肉）与后端代码 / 数据库 / 静态资源的分工，纯静态站 vs 全栈应用选型；内嵌「网页拆壳透视器 + 请求追踪动画」。
-- [03 IP 与端口](https://vintlin.com/ai-atlas/#ip-and-port): 域名/DNS、IP（楼栋地址）、端口（门牌号）、localhost:3000 为何别人打不开与 EADDRINUSE 端口冲突排查；内嵌「快递路由与敲门模拟器」。
-- [04 GitHub](https://vintlin.com/ai-atlas/#github): Git（本地版本时光机）vs GitHub（云端托管与协作），Repo / Commit / Branch / Push & Pull / PR 与防密钥泄露；内嵌「4 键极简 Git 时光机」。
-- [05 Markdown vs docs](https://vintlin.com/ai-atlas/#markdown-vs-docs): 纯文本语义结构 vs 富文本隐藏 XML 噪声，为什么 AI 与 Git 天生偏爱 Markdown；内嵌「同文双栏 X 光透视对比器」。
+- [02 前后端组成](https://vintlin.com/ai-atlas/#frontend-backend): 餐厅大堂与后厨类比 + 打开文件夹真正看到的 6 样文件（HTML/CSS/JS、后端代码、数据库、静态资源）+ 纯静态 vs 全栈选型；内嵌「网页拆壳透视器 + 请求追踪动画」。
+- [03 IP 与端口](https://vintlin.com/ai-atlas/#ip-and-port): 地址栏 4 种常见地址速查（localhost:5173 / 192.168.x.x / 公网域名 / EADDRINUSE 端口冲突）；内嵌「快递路由与敲门模拟器」。
+- [04 GitHub](https://vintlin.com/ai-atlas/#github): 新手 4 个 Git 动作（Commit / Branch / Push / Clone）+ UGit 可视化客户端 + 防密钥泄露；内嵌「4 键极简 Git 时光机」。
+- [05 Markdown vs docs](https://vintlin.com/ai-atlas/#markdown-vs-docs): 日常 90% 场景只需记住的 5 个 Markdown 符号 + Obsidian/Typora 搭配 + 为什么 AI 偏爱纯文本 .md；内嵌「同文双栏 X 光透视对比器」。
 
 ## Phase 3: Vibe Coding 与多 Agent 实战
-- [06 Vibe Coding 起步](https://vintlin.com/ai-atlas/#vibe-coding-starter): 工具三层阶梯（网页端 → AI IDE → 终端/桌面 Agent）、Skill 复用、参考站视觉锚点与结构化提示词；内嵌「需求拆解 Prompt 组装器」。
-- [07 执行 & 审核 Subagent](https://vintlin.com/ai-atlas/#executor-reviewer-subagent): 上下文污染与自评盲区、主控/执行者/独立审核者（Eval）闭环、Skill vs Subagent 分工边界；内嵌「上下文污染 vs Subagent 隔离对比演进图」。
+- [06 Vibe Coding 起步](https://vintlin.com/ai-atlas/#vibe-coding-starter): 三层工具阶梯（Lovable/Bolt → Cursor/Windsurf → Claude Code/Codex/Antigravity）、参考图锚点与黄金四步工作流；内嵌「需求拆解 Prompt 组装器」。
+- [07 执行 & 审核 Subagent](https://vintlin.com/ai-atlas/#executor-reviewer-subagent): 主窗口 / Skill / 执行 Subagent / 独立审核 Subagent 决策表 + 手动“双窗口验收法”；内嵌「上下文污染 vs Subagent 隔离对比演进图」。
 
 ## 延伸阅读（vintlin.com）
 - 一文理解各种 AI 名词: https://vintlin.com/posts/a-brief-explanation-of-various-ai-terms/
