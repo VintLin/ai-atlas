@@ -1,0 +1,38 @@
+{
+  "name": "ai-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Atlas（AI 通识图谱）— Vibe Coding 时代的 8 模块交互式 AI 素养通识地图",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "deploy:pages": "npm run check && npm run test && npm run build && gh-pages -d dist --branch gh-pages --dotfiles --nojekyll"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.0.0-beta.4",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource/dm-mono": "^5.3.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "gh-pages": "^6.3.0",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

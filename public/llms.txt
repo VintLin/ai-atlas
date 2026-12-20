@@ -1,0 +1,24 @@
+# AI Atlas — AI 通识图谱
+
+> URL: https://vintlin.com/ai-atlas/
+> 姊妹站点: DevAtlas (https://vintlin.com/dev-atlas/)
+> 定位: Vibe Coding 时代的交互式 AI 素养通识地图（8 大模块 · 8 个纯前端 SVG 微交互实验）
+
+## Phase 1: Day 1 上手与心智
+- [00 如果我第一天使用 AI 我会](https://vintlin.com/ai-atlas/#day-1-with-ai): 必装软件、必装 Skill、电脑基础配置、实用 AI 技巧与新手避坑清单；内嵌「Day 1 起步配置清单生成器」。
+- [01 AI 名词概念](https://vintlin.com/ai-atlas/#ai-concepts): 从 LLM、Token、Context Window、RAG、微调、Function Calling、MCP，到 CLI、Agent Skill、AGENTS.md、SubAgent、Harness Engineering 与 Eval；内嵌「Token/上下文窗口模拟器」与「三层同心圆图谱」，联动 Vint 博客两篇原文深读。
+
+## Phase 2: Vibe Coding 必备工程常识
+- [02 前后端组成](https://vintlin.com/ai-atlas/#frontend-backend): HTML（骨架）/ CSS（皮肤）/ JS（肌肉）与后端代码 / 数据库 / 静态资源的分工，纯静态站 vs 全栈应用选型；内嵌「网页拆壳透视器 + 请求追踪动画」。
+- [03 IP 与端口](https://vintlin.com/ai-atlas/#ip-and-port): 域名/DNS、IP（楼栋地址）、端口（门牌号）、localhost:3000 为何别人打不开与 EADDRINUSE 端口冲突排查；内嵌「快递路由与敲门模拟器」。
+- [04 GitHub](https://vintlin.com/ai-atlas/#github): Git（本地版本时光机）vs GitHub（云端托管与协作），Repo / Commit / Branch / Push & Pull / PR 与防密钥泄露；内嵌「4 键极简 Git 时光机」。
+- [05 Markdown vs docs](https://vintlin.com/ai-atlas/#markdown-vs-docs): 纯文本语义结构 vs 富文本隐藏 XML 噪声，为什么 AI 与 Git 天生偏爱 Markdown；内嵌「同文双栏 X 光透视对比器」。
+
+## Phase 3: Vibe Coding 与多 Agent 实战
+- [06 Vibe Coding 起步](https://vintlin.com/ai-atlas/#vibe-coding-starter): 工具三层阶梯（网页端 → AI IDE → 终端/桌面 Agent）、Skill 复用、参考站视觉锚点与结构化提示词；内嵌「需求拆解 Prompt 组装器」。
+- [07 执行 & 审核 Subagent](https://vintlin.com/ai-atlas/#executor-reviewer-subagent): 上下文污染与自评盲区、主控/执行者/独立审核者（Eval）闭环、Skill vs Subagent 分工边界；内嵌「上下文污染 vs Subagent 隔离对比演进图」。
+
+## 延伸阅读（vintlin.com）
+- 一文理解各种 AI 名词: https://vintlin.com/posts/a-brief-explanation-of-various-ai-terms/
+- 一文理解各种 AI 名词（续）: https://vintlin.com/posts/a-brief-explanation-of-various-ai-terms-2/
+- DevAtlas 软件工程核心原则图谱: https://vintlin.com/dev-atlas/

@@ -1,0 +1,364 @@
+@import "tailwindcss";
+
+:root {
+  /* Layout & vertical rhythm (40 / 24 / 16) */
+  --measure: 39rem;
+  --measure-wide: 46rem;
+  --focus-max: 42rem;
+  --workspace-max: 1080px;
+  --space-section: 2.5rem;
+  --space-block: 1.5rem;
+  --space-item: 1rem;
+
+  /* Typography — 2-weight cap (400 / 500 only) */
+  --font-sans:
+    "Inter Variable",
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Noto Sans SC",
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  --font-mono:
+    "DM Mono",
+    ui-monospace,
+    "SFMono-Regular",
+    Menlo,
+    Monaco,
+    Consolas,
+    monospace;
+
+  --text-base: 0.9375rem;
+  --leading-base: 1.87;
+  --leading-workspace: 1.75;
+  --text-sm: 0.875rem;
+  --text-xs: 0.78125rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+
+  /* Neutral surface & ink tokens (Light — vint-ui-design SSOT) */
+  --bg-rgb: 255 255 255;
+  --panel: rgba(255, 255, 255, 0.78);
+  --panel-strong: rgba(255, 255, 255, 0.96);
+  --bevel-top: rgb(255 255 255 / 0.65);
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-subtle: #f4f4f2;
+  --surface-muted: #ecece8;
+  --ink: #09090b;
+  --body: #5c5c66;
+  --muted: #71717a;
+  --subtle: #a1a1aa;
+  --line: rgba(9, 9, 11, 0.09);
+  --line-strong: rgba(9, 9, 11, 0.17);
+  --grid-dot: rgba(24, 24, 27, 0.08);
+  --marker: #ffd43b;
+  --marker-ink: #09090b;
+
+  /* 4-tone hairline ramp (Light — vint-draw SSOT) */
+  --hairline-plate: #ffffff;
+  --hairline-hi: #232327;
+  --hairline-edge: #a4a4ac;
+  --hairline-mid: #c3c3c9;
+  --hairline-lo: #e0e0e4;
+  --hairline-stroke: 0.9;
+
+  /* Restrained macaron semantic accents (Light) */
+  --accent-blue-fill: #eff6ff;
+  --accent-blue-stroke: #60a5fa;
+  --accent-blue-solid: #2563eb;
+  --accent-blue-text: #1d4ed8;
+
+  --accent-amber-fill: #fffbeb;
+  --accent-amber-stroke: #f59e0b;
+  --accent-amber-solid: #d97706;
+  --accent-amber-text: #b45309;
+
+  --accent-emerald-fill: #ecfdf5;
+  --accent-emerald-stroke: #34d399;
+  --accent-emerald-solid: #059669;
+  --accent-emerald-text: #047857;
+
+  --accent-rose-fill: #fff1f2;
+  --accent-rose-stroke: #fb7185;
+  --accent-rose-solid: #e11d48;
+  --accent-rose-text: #be123c;
+
+  --accent-violet-fill: #f5f3ff;
+  --accent-violet-stroke: #a78bfa;
+  --accent-violet-solid: #7c3aed;
+  --accent-violet-text: #6d28d9;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1rem;
+
+  color-scheme: light;
+}
+
+html.dark,
+:root[data-theme="dark"] {
+  --bg-rgb: 5 5 5;
+  --panel: rgba(17, 17, 19, 0.78);
+  --panel-strong: rgba(14, 14, 16, 0.96);
+  --bevel-top: rgb(255 255 255 / 0.05);
+
+  --bg: #050505;
+  --surface: #111113;
+  --surface-subtle: #18181b;
+  --surface-muted: #232329;
+  --ink: #f4f4f5;
+  --body: #a1a1aa;
+  --muted: #71717a;
+  --subtle: #52525b;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --grid-dot: rgba(255, 255, 255, 0.085);
+  --marker: #ffd43b;
+  --marker-ink: #18181b;
+
+  /* 4-tone hairline ramp (Dark — vint-draw SSOT) */
+  --hairline-plate: #111113;
+  --hairline-hi: #d0d6e0;
+  --hairline-edge: #5b5d64;
+  --hairline-mid: #3e3e44;
+  --hairline-lo: #29292d;
+
+  /* Restrained macaron semantic accents (Dark) */
+  --accent-blue-fill: rgba(96, 165, 250, 0.16);
+  --accent-blue-stroke: #60a5fa;
+  --accent-blue-solid: #3b82f6;
+  --accent-blue-text: #93c5fd;
+
+  --accent-amber-fill: rgba(251, 146, 60, 0.16);
+  --accent-amber-stroke: #fb923c;
+  --accent-amber-solid: #f97316;
+  --accent-amber-text: #fdba74;
+
+  --accent-emerald-fill: rgba(52, 211, 153, 0.15);
+  --accent-emerald-stroke: #34d399;
+  --accent-emerald-solid: #10b981;
+  --accent-emerald-text: #6ee7b7;
+
+  --accent-rose-fill: rgba(251, 113, 133, 0.16);
+  --accent-rose-stroke: #fb7185;
+  --accent-rose-solid: #f43f5e;
+  --accent-rose-text: #fda4af;
+
+  --accent-violet-fill: rgba(167, 139, 250, 0.16);
+  --accent-violet-stroke: #a78bfa;
+  --accent-violet-solid: #8b5cf6;
+  --accent-violet-text: #c4b5fd;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background-color: var(--bg);
+  overflow-x: hidden;
+  scrollbar-color: color-mix(in srgb, var(--muted) 28%, transparent) var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--body);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-workspace);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 1.5px solid color-mix(in srgb, var(--ink) 45%, transparent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(136, 136, 136, 0.24);
+}
+
+/* Core Hairline Primitives (.ds-*) */
+.ds-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+  transition:
+    border-color 180ms ease,
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ds-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: calc(var(--radius-lg) - 1px);
+  box-shadow: 0 1px 0 0 var(--bevel-top) inset;
+}
+
+.ds-card-interactive {
+  cursor: pointer;
+}
+
+.ds-card-interactive:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-1px);
+}
+
+.ds-section-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ds-marker-inline {
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--marker) 55%, transparent) 38%,
+    transparent 38%
+  );
+  color: var(--ink);
+  font-weight: var(--weight-medium);
+  padding: 0 2px;
+}
+
+.ds-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+  color: var(--body);
+  padding: 0.28rem 0.72rem;
+  font-size: 0.78rem;
+  font-weight: var(--weight-regular);
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.ds-pill:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.ds-pill[data-active="true"] {
+  border-color: var(--ink);
+  background-color: var(--ink);
+  color: var(--bg);
+  font-weight: var(--weight-medium);
+}
+
+.ds-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--body);
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.ds-btn-ghost[data-variant="bordered"] {
+  border-color: var(--line);
+  background-color: var(--surface);
+}
+
+.ds-btn-ghost:hover {
+  border-color: var(--line-strong);
+  background-color: var(--surface-subtle);
+  color: var(--ink);
+}
+
+.ds-svg-canvas {
+  background-color: var(--hairline-plate);
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+/* Subtle SVG pulse & flow animations */
+@keyframes ai-flow-dash {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ai-pulse-ring {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+.ai-flow-line {
+  stroke-dasharray: 4 4;
+  animation: ai-flow-dash 1.2s linear infinite;
+}
+
+.ai-pulse-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ai-pulse-ring 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-flow-line,
+  .ai-pulse-dot {
+    animation: none !important;
+  }
+  .ds-frame,
+  .ds-card-interactive {
+    transition: none !important;
+    transform: none !important;
+  }
+}
