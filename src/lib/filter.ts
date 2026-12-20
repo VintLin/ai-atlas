@@ -33,6 +33,14 @@ export function filterModules(
       mod.analogy.headline,
       mod.analogy.detail,
       ...mod.keywords,
+      ...(mod.appShowcase ?? []).flatMap((a) => [a.name, a.category, a.oneLiner, a.whyUse]),
+      ...(mod.featuredConcepts ?? []).flatMap((c) => [
+        c.name,
+        c.badge,
+        c.plainMeaning,
+        c.whenToUse
+      ]),
+      ...(mod.comparisonTable ? [mod.comparisonTable.title, ...mod.comparisonTable.rows.flat()] : []),
       ...mod.conceptTiers.flatMap((tier) => [
         tier.title,
         ...tier.items.flatMap((i) => [i.term, i.summary])

@@ -10,28 +10,31 @@ export function Lab00Day1() {
   const [copied, setCopied] = useState(false);
 
   const stack = {
-    model: goal === "daily" ? "Claude / ChatGPT 网页版" : "Claude Code + 1 个主力模型",
+    model:
+      goal === "daily"
+        ? "ChatGPT + Raycast + Xnip"
+        : "ChatGPT + Claude Code / Codex + Ghostty",
     env:
       os === "macos"
         ? goal === "daily"
-          ? "开启文件后缀 + ~/Workspace"
-          : "Homebrew + Node 22 + Git + ~/code"
+          ? "显示文件后缀 + Obsidian/Typora + ~/Workspace"
+          : "Homebrew + Node 22 + Git + UGit + ~/code"
         : goal === "daily"
-          ? "开启文件后缀 + C:\\Workspace"
-          : "winget + Node 22 + Git + C:\\code",
+          ? "显示文件后缀 + Obsidian/Typora + C:\\Workspace"
+          : "winget + Node 22 + Git + UGit + C:\\code",
     skills:
       goal === "daily"
         ? "humanizer-zh · grill-me"
-        : "writing-beats · humanizer-zh · Skill Flow",
+        : "Skill Flow + humanizer-zh + grill-me + find-skills",
     firstTask:
       goal === "daily"
-        ? "整理 1 份凌乱会议纪要为 Markdown"
-        : "用纯静态 HTML 做出 1 个倒计时小页面"
+        ? "用 Xnip 截一张报错图或整理 1 份会议纪要为 .md"
+        : "在 Ghostty 里让 Claude Code 写 1 个倒计时静态网页"
   };
 
   const markdownChecklist = [
     `# 我的 Day 1 AI 起步清单 (${os === "macos" ? "macOS" : "Windows"} · ${goal === "daily" ? "日常办公" : "Vibe Coding"})`,
-    `- [ ] 主力大脑：${stack.model}`,
+    `- [ ] 核心软件：${stack.model}`,
     `- [ ] 电脑配置：${stack.env}`,
     `- [ ] 首批 Skill：${stack.skills}`,
     `- [ ] 第一个 5 分钟任务：${stack.firstTask}`
@@ -132,7 +135,7 @@ export function Lab00Day1() {
             className="ai-flow-line"
           />
 
-          {/* Node 1: Brain */}
+          {/* Node 1 */}
           <rect
             x="20"
             y="42"
@@ -144,19 +147,19 @@ export function Lab00Day1() {
             strokeWidth="1"
           />
           <text x="32" y="64" fontSize="10" fontFamily="var(--font-mono)" fill="var(--accent-blue-text)">
-            01 · BRAIN
+            01 · APPS
           </text>
           <text x="32" y="84" fontSize="12" fontWeight="500" fill="var(--ink)">
-            主力模型
+            主力软件
           </text>
-          <text x="32" y="106" fontSize="10.5" fill="var(--body)">
-            {goal === "daily" ? "1 个对话主力" : "Claude Code + 主力"}
+          <text x="32" y="106" fontSize="10" fill="var(--body)">
+            {goal === "daily" ? "ChatGPT + Xnip" : "Claude Code + Ghostty"}
           </text>
           <text x="32" y="124" fontSize="9.5" fill="var(--muted)">
-            先深用 7 天再横评
+            {os === "macos" ? "+ Raycast 效率启动" : "+ 顺手截图与终端"}
           </text>
 
-          {/* Node 2: Env */}
+          {/* Node 2 */}
           <rect
             x="180"
             y="42"
@@ -171,16 +174,16 @@ export function Lab00Day1() {
             02 · {os.toUpperCase()}
           </text>
           <text x="192" y="84" fontSize="12" fontWeight="500" fill="var(--ink)">
-            电脑配置
+            电脑与文档
           </text>
-          <text x="192" y="106" fontSize="10.5" fill="var(--body)">
+          <text x="192" y="106" fontSize="10" fill="var(--body)">
             {os === "macos" ? "~/code 英文目录" : "C:\\code 英文目录"}
           </text>
           <text x="192" y="124" fontSize="9.5" fill="var(--muted)">
-            {goal === "daily" ? "显示文件扩展名" : "Node 22 + Git"}
+            {goal === "daily" ? "Obsidian / Typora" : "Node + Git + UGit"}
           </text>
 
-          {/* Node 3: Skill */}
+          {/* Node 3 */}
           <rect
             x="340"
             y="42"
@@ -195,16 +198,16 @@ export function Lab00Day1() {
             03 · SKILL
           </text>
           <text x="352" y="84" fontSize="12" fontWeight="500" fill="var(--ink)">
-            复用菜谱
+            首批技能包
           </text>
-          <text x="352" y="106" fontSize="10.5" fill="var(--body)">
-            {goal === "daily" ? "润色 · 访谈" : "Skill Flow 统一装"}
+          <text x="352" y="106" fontSize="10" fill="var(--body)">
+            {goal === "daily" ? "humanizer · grill" : "Skill Flow 统一同步"}
           </text>
           <text x="352" y="124" fontSize="9.5" fill="var(--muted)">
             重复 3 次再封装
           </text>
 
-          {/* Node 4: First Win */}
+          {/* Node 4 */}
           <rect
             x="500"
             y="42"
@@ -221,7 +224,7 @@ export function Lab00Day1() {
           <text x="512" y="84" fontSize="12" fontWeight="500" fill="var(--ink)">
             5 分钟首胜
           </text>
-          <text x="512" y="106" fontSize="10.5" fill="var(--body)">
+          <text x="512" y="106" fontSize="10" fill="var(--body)">
             {goal === "daily" ? "洗 1 份会议纪要" : "做 1 个倒计时页"}
           </text>
           <text x="512" y="124" fontSize="9.5" fill="var(--muted)">

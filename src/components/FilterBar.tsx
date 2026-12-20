@@ -57,7 +57,7 @@ export function FilterBar({
             type="search"
             value={query}
             onChange={(e) => onQueryChange(e.target.value)}
-            placeholder="搜索模块、名词或卡点（如 localhost、Token、GitHub、Subagent）…"
+            placeholder="搜索模块、软件或名词（如 AGENTS.md、Skill、Ghostty、localhost）…"
             aria-label="搜索 AI 通识模块"
             className="w-full rounded-[var(--radius-sm)] border border-[var(--line)] bg-[var(--surface-subtle)] py-1.5 pr-8 pl-8 text-[13.5px] text-[var(--ink)] placeholder:text-[var(--muted)] focus:border-[var(--line-strong)] focus:bg-[var(--surface)]"
           />

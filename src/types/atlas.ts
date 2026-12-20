@@ -13,6 +13,33 @@ export interface PhaseMeta {
   accent: AccentTone;
 }
 
+export interface AppCardItem {
+  name: string;
+  category: string;
+  priority: PriorityLevel;
+  icon?: string;
+  monogram?: string;
+  oneLiner: string;
+  whyUse: string;
+  installCmd?: string;
+  url: string;
+}
+
+export interface FeaturedConcept {
+  name: string;
+  badge: string;
+  priority: PriorityLevel;
+  plainMeaning: string;
+  whenToUse: string;
+  exampleCode?: string;
+}
+
+export interface ComparisonTable {
+  title: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ConceptTier {
   level: string;
   title: string;
@@ -57,6 +84,9 @@ export interface AtlasModule {
     headline: string;
     detail: string;
   };
+  appShowcase?: AppCardItem[];
+  featuredConcepts?: FeaturedConcept[];
+  comparisonTable?: ComparisonTable;
   conceptTiers: ConceptTier[];
   pitfalls: PitfallItem[];
   prompts: PromptTemplate[];
